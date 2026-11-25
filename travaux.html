@@ -1,47 +1,25 @@
-<html>
-	<head>
-		<title> Portfolio de Eythann Leroy </title>
-	</head>
-	<body>
-
-		<link rel="stylesheet" href="CSS_Global.css">
-		
-		<nav class="liens"> <!-- target pour ouverture d'un nouvel onglet + nav = balise pour liens de navigation uniquement PAS aux infos ou pour 1 seul lien -->
-			<a href="index.html"> Accueil </a>
-			<a href="identification.html"> Identification </a> <!-- sous menu avec 3 onglets minim. -->
-			<a href="parcours.html"> Mon parcours </a> <!-- Stage, Formation, Compétences, tout ça dedans -->
-			<a href="projetFutur.html"> Projet futur </a> <!-- Après le BTS, mes inspirations.. -->
-			<a href="travaux.html"> Mes travaux </a> <!-- Projet en cours, travail en stage, projet perso ... -->
-			<a href="veille.html"> Dossier de veille </a> <!-- Ma veille informationnelles sur les robots humanoides -->
-			<!-- OPTIONNEL  <a href=""> Hobby </a> -->
-		</nav>
-
-		<h2> Ici, vous pourrez accéder à tout mes travaux et projets réalisé jusqu'ici que ce soit dans le cadre de mes études ou à titre personnel ! </h2>
-		
-		<div class="id">
-			<ul>
-				<li class="main">
-					<h3> Travail scolaire <h3>
-					<ul>
-						<li> <u> Contexte :</u> Tout premier "gros" devoir de plusieurs mois dans le but de réaliser un faux site marchand statique sur le thème des couverts et ornements de table. 
-						Il évolue ensuite en un site dynamique avec base de donnée et simulation connexion client.. </li> <br>
-						<li> <u> Besoins :</u> Réponse à un cahier des charges évolutif </li> <br>
-						<li> <u> Période :</u> Début année scolaire (Octobre/Novembre) -> Fin d'année scolaire (Mai/Juin) </li> <br>
-						<li> <u> Groupe ou seul:</u> Initialement groupé, finalement fait seul </li> <br>
-						<li> <u> Langage et outils:</u> Au début, utilisation de html, css et un peu de python. En terme d'outils, notamment pour le code étant Notepad++. En fin décembre, utilisation amélioré en php et avec une base de donnée local sur MariaDB 
-						toujours codé sur Notepad++ et utilisation de XAMPP pour les tests en local avec la bdd et du php notamment. </li> <br>
-						<li> <u> Méthode utilisé:</u> A la base de ce projet, un croquis fut réalisé, via ce croquis, nous avons agréé d'un cahier des charges pour le début du code du site statique avec les premiers tests en html et css sur la page d'accueil avant d'élargir le site.
-						J'ai testé autant que possible chaque fonctionnalité que le site pouvais posséder, même les cas les plus improbables pour régler un maximum de détails. Une fois la version statique validé, je commence la version dynamique en imaginant et créant la BDD 
-						qui me servira aussi bien pour les produits que pour stocker les informations clients. Une fois la bdd créé, je met en place mes pages php qui remplaceront mes anciennes pages html, le php me permettra de faire des injections SQL et de donc communiquer
-						avec ma BDD local pour le stockage d'informations en temps réel. </li> <br>
-						<li> <u> Illustrations :</u> Croquis manquant </li> <br>
-						<li> <u> Bilan:</u> Ce travail de longue haleine ma permis d'améliorer mes compétences en html, css mais surtout php et en gestion de bdd qui fût le plus gros de ce projet. J'ai aussi appris à gérer mon temps et à m'adapter aux différentes contraites que 
-						pouvais m'imposer un cahier des charges et ça tout au long du projet. </li>
-					</ul>
-				</li>
-			</ul>
-		</div>
-		
-		
-	</body>
-</html>
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Travaux | Eythann Leroy</title><meta name="description" content="Projet de BTS SIO d'Eythann Leroy : site marchand statique puis dynamique en PHP et MariaDB.">
+<meta property="og:title" content="Travaux | Eythann Leroy"><meta property="og:description" content="Projet de BTS SIO d'Eythann Leroy : site marchand statique puis dynamique en PHP et MariaDB."><meta property="og:type" content="website"><meta property="og:url" content="https://eythannleroy.github.io/EythannLeroy-Portfolio/travaux.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2312233b'/%3E%3Ctext x='50' y='68' font-size='56' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3EEL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Eythann Leroy</a><nav aria-label="Navigation principale"><ul><li><a href="index.html">Accueil</a></li><li><a href="identification.html">Identification</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="travaux.html" aria-current=page>Travaux</a></li><li><a href="veille.html">Veille</a></li><li><a href="projetFutur.html">Projet futur</a></li></ul></nav></div></header>
+<main id="contenu">
+<div class="wrap page"><h1>Mes travaux</h1><p class="lead">Mon projet le plus marquant à ce jour : un site marchand, du croquis à la base de données.</p>
+<section><h2>Site marchand « couverts et ornements de table »</h2>
+<p class="prose">Premier grand devoir de l'année : un faux site marchand d'abord statique, devenu dynamique avec une base de données et une simulation de connexion client.</p>
+<ul class="tags"><li>HTML</li><li>CSS</li><li>PHP</li><li>MariaDB</li><li>XAMPP</li><li>Notepad++</li></ul><br>
+<dl class="spec"><dt>Besoin</dt><dd>Répondre à un cahier des charges évolutif.</dd>
+<dt>Période</dt><dd>D'octobre-novembre à mai-juin.</dd>
+<dt>Équipe</dt><dd>Démarré en groupe, terminé seul.</dd>
+<dt>Outils</dt><dd>Version statique en HTML et CSS, un peu de Python. Dès fin décembre : PHP et base MariaDB locale, testés avec XAMPP, le tout codé sous Notepad++.</dd>
+<dt>Méthode</dt><dd>Un croquis a servi de base au cahier des charges. J'ai d'abord codé la page d'accueil en HTML et CSS, puis élargi le site en testant chaque fonctionnalité, y compris les cas improbables. Une fois la version statique validée, j'ai conçu la base de données (produits et clients) et remplacé les pages HTML par des pages PHP qui interrogent la base en SQL.</dd>
+<dt>Bilan</dt><dd>Progrès en HTML et CSS, surtout en PHP et en gestion de base de données, qui a été le gros du projet. J'ai aussi appris à gérer mon temps et à m'adapter aux contraintes d'un cahier des charges sur la durée.</dd></dl>
+<!-- À ajouter : captures d'écran du site et du croquis, lien vers le dépôt GitHub -->
+</section></div></main>
+<footer><div class="wrap"><span>© 2026 Eythann Leroy, étudiant en BTS SIO option SLAM, Lycée du Parc des Loges (Évry)</span><a href="Eythann-Leroy-CV.pdf" download>Télécharger mon CV (PDF)</a></div></footer>
+</body></html>
