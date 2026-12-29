@@ -1,0 +1,156 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html>
+	<head>
+		<title> K&A Officiel - Arts de la table </title> <!-- titre sujet à changement -->
+		<style>
+			body {
+				margin: 0;
+				font-family: Segoe Script, sans-serif;
+			}
+	
+			.main {
+				background: #0044ff; /* bleu foncé */
+				height: 185px;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+			}
+	
+			.main img {
+				width: 160px;
+				height: auto;
+			}
+	
+			.liens {
+				background: #1177de; /* bleu un peu foncé */
+				display: flex;
+				justify-content: space-evenly;
+				align-items: center;
+				height: 60px;
+				font-size: 22px;
+			}
+	
+			.liens a { /* garder un espace avec un a pour fonctionner */
+				color: white;
+				text-decoration: none;
+				font-weight: bold;
+			}
+
+			.produits {
+				max-width: 1000px;
+				margin: 50px auto;
+				display: flex;
+				justify-content: space-evenly;
+				gap: 50px;
+			}
+ 
+            .title {
+			    text-align: center;
+				font-size: 37px;
+				
+			}
+			
+			.NC {
+				text-align: center;
+				font-size: 10px;
+			}
+			
+			.titreProduits {
+				margin: 10px;
+				display: flex;
+				justify-content: space-evenly;
+				gap: 0px;
+			}
+			
+			.produits img {
+				width: 150px;
+				height: 150px;
+			}
+
+            /*texte d'intro juste après les produits*/
+			.intro {
+				text-align: center;
+				font-size: 28px;
+				font-family: Segoe Script, cursive;
+				margin: 35px;
+			}
+			
+			.histoireH {
+				text-align: center;
+				font-size: 30px;
+			}
+			
+			.histoireP {
+				font-size: 18px;
+			}
+			
+			/* footer pour info de fin de page */
+			footer {
+				background: black;
+				color: white;
+				text-align: center;
+				padding: 30px 10px;
+				font-family: Arial;
+			}
+		</style>
+		<script>
+			function bienvenue() {
+				alert("Bienvenue chez K&A - Arts de la table !");
+			}
+		</script>
+	</head>
+
+
+	<body><div style="background:#12233b;color:#fff;padding:10px 16px;font:16px Arial,sans-serif;text-align:center">Version de démonstration sans serveur : l’inscription, la connexion et le panier ne sont pas actifs. <a href="../../travaux.html" style="color:#fff">Retour au portfolio</a></div>
+		Bienvenue inconnu !		
+		<header class="main">
+			<img src="Images/Logo.PNG" alt="Logo K&A">
+		</header>
+
+		<nav class="liens"> <!-- target pour ouverture d'un nouvel onglet + nav = balise pour liens de navigation uniquement PAS aux infos ou pour 1 seul lien -->
+			<a href="index.html"> Accueil </a>
+			<a href="produits.html"> Nos Produits </a>
+			<a href="magasins.html"> Nos Magasins </a>
+			<a href="avis.html"> Avis Client </a>
+						<a href="inscription.html"> Inscription </a>
+			<a href="connexion.html"> Connexion </a>
+						
+						
+		</nav>
+        
+		<p class="title"> <b> <u> Découvrez toute notre gamme de produits d'arts de la table juste ici </u> </b> </p>
+		<p class="NC"> image ci-dessous non contractuelle </p>
+		<section class="produits"> <!-- liens avec leurs image pour éviter plusieurs map répétitif-->
+			<a href="produits.html" target="_blank"> <img src="Images/ImageAssiette.jpg" alt="Assiettes"> </a> <!-- les images cliquable -->
+			<a href="produits.html" target="_blank"> <img src="Images/ImageCouverts.jpg" alt="Couverts"> </a>
+			<a href="produits.html" target="_blank"> <img src="Images/ImageNappe1.jpg" alt="Nappe"> </a>
+			<a href="produits.html" target="_blank"> <img src="Images/ImageVerre.jpg" alt="Verre"> </a>
+		</section>
+		<section class="titreProduits"> <!-- section sert de balise qui regroupe une certaines thématique -->
+		    <p> Assiettes </p>
+			<p> Couverts </p>
+			<p> Nappes </p>
+			<p> Verres </p>
+		</section>	
+
+		<p class="intro">
+			Chez K&A, fabricant d'exception, nous faisons ce qui se fait de meilleur pour que vous puissiez briller lors de vos repas quotidiens et vos grands événements.
+		</p>
+		
+		<h2 class="histoireH"> Un petit cours d'histoire sur qui nous sommes... </h2>
+		<p class="histoireP"> Depuis 2022, les 2 pères fondateurs de cette marque ce battent pour pouvoir proposer des produits à mettre sur votre table qui soit éco-responsable mais aussi pas trop chère ! </p>
+		<p class="histoireP">	En effet, K&A s'est engagé auprès de maintenant 100 producteurs bio qui utilisent les matières premières issue d'une exploitation durable et surtout locale ! </p>
+		<p class="histoireP">	Grâce à leurs exploits, K&A est maintenant vu comme un concurrent sérieux et responsable employant plusieurs centaines d'employés en Europe.</p>
+		
+		
+		<footer> <!-- très utile pour fin de page sans avoir à faire une div précise -->
+			<h1> Nos contacts </h1>
+			<p> <strong> TikTok : </strong> K&A-Official </p>
+			<p> <strong> Instragram : </strong> K&A-ArtsDeTableFr </p>
+			<p> <strong> Facebook : </strong> K&A_OfficielFr </p>
+			<p> <strong> Mail : </strong> K&A-Contacts@supportKA.com </p>
+			<p> <strong> Téléphone : </strong> 01 48 22 70 91 </p>
+			<p> © 2025 K&A Production&Co. - Tous droits réservés </p>
+		</footer>
+	</body>
+</html>
