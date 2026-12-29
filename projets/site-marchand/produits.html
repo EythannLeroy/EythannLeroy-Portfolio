@@ -1,0 +1,229 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html>
+    <head>
+		<title> K&A Officiel - Arts de la table </title>
+		<style>
+			body {
+				margin: 0;
+				font-family: Segoe Script, sans-serif;
+			}
+	
+			.main {
+				background: #0044ff; /* bleu foncé */
+				height: 185px;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+			}
+	
+			.main img {
+				width: 160px;
+				height: auto;
+			}
+	
+			.liens {
+				background: #1177de; /* bleu un peu foncé */
+				display: flex;
+				justify-content: space-evenly;
+				align-items: center;
+				height: 60px;
+				font-size: 22px;
+			}
+	
+			.liens a { /* garder un espace avec un a pour fonctionner */
+				color: white;
+				text-decoration: none;
+				font-weight: bold;
+			}
+
+			.liste {
+				font-size: 25px;
+				display: flex;
+				flex-direction: column; /* alignement vertical */
+				gap: 20px;
+			}
+			
+			h1 {
+				text-align: center;
+			}	
+
+			/* pour avoir les images avec le texte à coté */
+			.objet {
+				display: flex;
+				align-items: center; /* alignement vertical de l'image avec texte */
+				gap: 15px;
+			}
+
+			.objet img { <!-- ce qui suis le nom de la classe sert à identifier certaines balises contenue dans la classe (ici image) -->
+				width: 120px;
+				height: 350px;
+			}
+			
+			/* footer pour info de fin de page */
+			footer {
+				background: black;
+				color: white;
+				text-align: center;
+				padding: 30px 10px;
+				font-family: Arial;
+			}
+		</style>
+	</head>
+	Bienvenue inconnu !	<body><div style="background:#12233b;color:#fff;padding:10px 16px;font:16px Arial,sans-serif;text-align:center">Version de démonstration sans serveur : l’inscription, la connexion et le panier ne sont pas actifs. <a href="../../travaux.html" style="color:#fff">Retour au portfolio</a></div>
+		<header class="main"> <!-- header = meme utilité que le footer mais pour le début de page, pas besoin de se battre avec une div-->
+			<img src="Images/Logo.PNG" alt="Logo K&A">
+		</header>
+
+		<nav class="liens"> <!-- target pour ouverture d'un nouvel onglet + nav = balise pour liens de navigation principaux !A GARDER SUR CHAQUE PAGE! -->
+			<a href="index.html"> Accueil </a>
+			<a href="produits.html"> Nos Produits </a>
+			<a href="magasins.html"> Nos Magasins </a>
+			<a href="avis.html"> Avis Client </a>
+						
+						<a href="inscription.html"> Inscription </a>
+			<a href="connexion.html"> Connexion </a>
+					</nav>
+		
+		<a name="ancre"> </a>
+		<br>
+		<div class="liste">
+			<h1> <u> Nos assiettes qui feront de l'effet : </u> </h1>
+										<div class="objet">
+								<img src = Images/Assiette1.webp alt="Image Assiette" >
+								<p> <!--Revoir ajout description-->  | "Rose" - 3.99€/pièce </p>
+								<form action="panier.html" method="get">
+									<input type="hidden" name="ID_Produit" value="1">
+									<input type="submit" value="Ajouter au panier">
+								</form>
+							</div>
+							
+													<div class="objet">
+								<img src = Images/Assiette2.webp alt="Image Assiette" >
+								<p> <!--Revoir ajout description-->  | "Rose alternatif" - 4.99€/pièce </p>
+								<form action="panier.html" method="get">
+									<input type="hidden" name="ID_Produit" value="2">
+									<input type="submit" value="Ajouter au panier">
+								</form>
+							</div>
+							
+													<div class="objet">
+								<img src = Images/Assiette3.webp alt="Image Assiette" >
+								<p> <!--Revoir ajout description-->  | "Vague" - 3.49€/pièce </p>
+								<form action="panier.html" method="get">
+									<input type="hidden" name="ID_Produit" value="3">
+									<input type="submit" value="Ajouter au panier">
+								</form>
+							</div>
+							
+													<div class="objet">
+								<img src = Images/Assiette4.jpg alt="Image Assiette" >
+								<p> <!--Revoir ajout description-->  | "MÃ»res" - 5.99€/pièce </p>
+								<form action="panier.html" method="get">
+									<input type="hidden" name="ID_Produit" value="4">
+									<input type="submit" value="Ajouter au panier">
+								</form>
+							</div>
+							
+												
+						<h1> <u> Nos set de couverts très originaux : </u> </h1>
+
+													<div class="objet">
+								<img src = Images/Couverts1.webp alt="Image Couverts" >
+								<p> <!--Revoir ajout description-->  | "Mag" - 9.99€/pièce </p>
+								<form action="panier.html" method="get">
+									<input type="hidden" name="ID_Produit" value="5">
+									<input type="submit" value="Ajouter au panier">
+								</form>
+							</div>
+
+													<div class="objet">
+								<img src = Images/Couverts2.webp alt="Image Couverts" >
+								<p> <!--Revoir ajout description-->  | "Or pur" - 11.99€/pièce </p>
+								<form action="panier.html" method="get">
+									<input type="hidden" name="ID_Produit" value="6">
+									<input type="submit" value="Ajouter au panier">
+								</form>
+							</div>
+
+													<div class="objet">
+								<img src = Images/Couverts3.jpg alt="Image Couverts" >
+								<p> <!--Revoir ajout description-->  | "Epoque" - 15.99€/pièce </p>
+								<form action="panier.html" method="get">
+									<input type="hidden" name="ID_Produit" value="7">
+									<input type="submit" value="Ajouter au panier">
+								</form>
+							</div>
+
+													<div class="objet">
+								<img src = Images/Couverts4.jpeg alt="Image Couverts" >
+								<p> <!--Revoir ajout description-->  | "Galet" - 8.99€/pièce </p>
+								<form action="panier.html" method="get">
+									<input type="hidden" name="ID_Produit" value="8">
+									<input type="submit" value="Ajouter au panier">
+								</form>
+							</div>
+
+												
+						<h1> <u> Notre collections de nappe (hors saison incluse) : </u> </h1>
+						
+													<div class="objet">
+								<img src = Images/Nappe1.jpg alt="Image Nappe" >
+								<p> <!--Revoir ajout description-->  | "Origine" - 15.99€/pièce </p>
+								<input type="button" name="Ajouter au panier" value="Valide" action="panier.html"/>
+							</div>
+
+													<div class="objet">
+								<img src = Images/Nappe2.webp alt="Image Nappe" >
+								<p> <!--Revoir ajout description-->  | "Fleuraison" - 13.99€/pièce </p>
+								<input type="button" name="Ajouter au panier" value="Valide" action="panier.html"/>
+							</div>
+
+													<div class="objet">
+								<img src = Images/Nappe3.webp alt="Image Nappe" >
+								<p> <!--Revoir ajout description-->  | "Voyage" - 18.99€/pièce </p>
+								<input type="button" name="Ajouter au panier" value="Valide" action="panier.html"/>
+							</div>
+
+													<div class="objet">
+								<img src = Images/Nappe4.jpg alt="Image Nappe" >
+								<p> <!--Revoir ajout description-->  | "Saison" - 22.99€/pièce </p>
+								<input type="button" name="Ajouter au panier" value="Valide" action="panier.html"/>
+							</div>
+
+												
+						<h1> <u> Sans oublier nos verres passe partout : </u> </h1>
+						
+													<div class="objet">
+								<img src = Images/Verres1.webp alt="Image Verres" >
+								<p> <!--Revoir ajout description-->  | "Cristal" - 3.99€/pièce </p>
+								<input type="button" name="Ajouter au panier" value="Valide" action="panier.html"/>
+							</div>
+													<div class="objet">
+								<img src = Images/Verres2.jpg alt="Image Verres" >
+								<p> <!--Revoir ajout description-->  | "Humeur" - 2.99€/pièce </p>
+								<input type="button" name="Ajouter au panier" value="Valide" action="panier.html"/>
+							</div>
+													<div class="objet">
+								<img src = Images/Verres3.webp alt="Image Verres" >
+								<p> <!--Revoir ajout description-->  | "Souvenir" - 9.99€/pièce </p>
+								<input type="button" name="Ajouter au panier" value="Valide" action="panier.html"/>
+							</div>
+													<div class="objet">
+								<img src = Images/Verres4.jpg alt="Image Verres" >
+								<p> <!--Revoir ajout description-->  | "Vert" - 15.99€/pièce </p>
+								<input type="button" name="Ajouter au panier" value="Valide" action="panier.html"/>
+							</div>
+								</div>
+		<a href="#ancre"> Retour en haut de la page </a>
+
+		<footer> <!-- très utile pour fin de page sans avoir à faire une div précise -->
+			<h1> Nos contacts </h1>
+			<p> <strong> TikTok : </strong> K&A-Official </p>
+			<p> <strong> Instragram : </strong> K&A-ArtsDeTableFr </p>
+			<p> <strong> Facebook : </strong> K&A_OfficielFr </p>
+			<p> <strong> Mail : </strong> K&A-Contacts@supportKA.com </p>
+			<p> <strong> Téléphone : </strong> 01 48 22 70 91 </p>
+			<p> © 2025 K&A Production&Co. - Tous droits réservés </p>
+		</footer>
+	</body>
+</html>
