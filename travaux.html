@@ -9,7 +9,7 @@
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="top"><div class="wrap"><a class="brand" href="index.html">Eythann Leroy</a><nav aria-label="Navigation principale"><ul><li><a href="index.html">Accueil</a></li><li><a href="identification.html">Identification</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="travaux.html" aria-current=page>Travaux</a></li><li><a href="veille.html">Veille</a></li><li><a href="projetFutur.html">Projet futur</a></li></ul></nav></div></header>
 <main id="contenu">
-<div class="wrap page"><h1>Mes travaux</h1><p class="lead">Mon projet le plus marquant à ce jour : un site marchand, du croquis à la base de données.</p>
+<div class="wrap page"><h1>Mes travaux</h1><p class="lead">Mes projets réalisés pendant le BTS SIO : un site marchand en première année et une application intranet en deuxième année.</p>
 <!-- Un <section> par projet. Indiquer la catégorie (Développement ou Réseau) dans .categorie et l’année de réalisation dans la liste « Année » -->
 <section><p class="categorie">Développement</p><h2>Site marchand « couverts et ornements de table »</h2>
 <p class="prose">Premier grand devoir de l'année : un faux site marchand d'abord statique, devenu dynamique avec une base de données et une simulation de connexion client.</p>
@@ -28,6 +28,18 @@
 <li>Remplacer le hachage MD5 des mots de passe, aujourd’hui dépassé, par <code>password_hash</code>.</li>
 </ul>
 <p><a class="btn" href="projets/site-marchand/index.html">Consulter le projet</a></p>
-</section></div></main>
+</section><section><p class="categorie">Développement</p><h2>EPI’Solidaire, intranet de la mairie de Getcet-sur-Mer</h2>
+<p class="prose">Application interne de gestion d’une épicerie solidaire, avec des accès différents pour l’employé, le secrétaire et le maire.</p>
+<dl class="spec"><dt>Année</dt><dd>2ᵉ année de BTS SIO, de septembre à novembre 2026.</dd>
+<dt>Équipe</dt><dd>Projet réalisé en duo du début à la fin, avec une répartition à 50/50.</dd>
+<dt>Base de départ</dt><dd>Fournie par le professeur : l’affichage pour un employé, avec uniquement la page profil.</dd>
+<dt>Notre travail</dt><dd>La distinction des rôles et les onglets propres au secrétaire et au maire.</dd>
+<dt>Technologies</dt><dd>PHP (architecture MVC), PDO, SQL, CSS, FPDF.</dd></dl>
+<h3>Fonctionnalités de l’application</h3>
+<ul class="prose"><li>Connexion et consultation du profil.</li><li>Gestion des commerces, des acheteurs, des habitants, des produits et des dons, selon le rôle.</li><li>Export de listes en PDF.</li><li>Statistiques sur les commerçants et sur les produits.</li></ul>
+<h3>Points à améliorer</h3>
+<ul class="prose"><li>Réparer le changement de mot de passe, qui provoque actuellement une erreur.</li><li>Vérifier le rôle sur chaque page, car certaines pages masquées du menu restent accessibles par leur adresse.</li><li>Remplacer le hachage MD5 des mots de passe par <code>password_hash</code>.</li></ul>
+<p><a class="btn" href="projets/epi-solidaire/index.html">Consulter le projet</a></p></section>
+</div></main>
 <footer><div class="wrap"><span>© 2026 Eythann Leroy, étudiant en BTS SIO option SLAM, Lycée du Parc des Loges (Évry)</span><a href="cv.html">Voir et télécharger mon CV</a></div></footer>
 </body></html>
