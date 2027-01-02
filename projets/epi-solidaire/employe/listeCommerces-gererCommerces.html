@@ -1,0 +1,136 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+	"http://www.w3.org/TR/xhtml1/DTD/xhtml11.dtd">
+	   
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr" lang="fr">
+
+	<head><meta charset="utf-8">
+		<title>Intranet de la mairie de GETCET sur Mer</title>
+		<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+		<link href="../styles.css" rel="stylesheet" type="text/css" />
+		
+		<link rel="icon" href="../images/Gecet.ico" />
+	</head>
+  
+	<body><div style="background:#12233b;color:#fff;padding:10px;text-align:center;font:15px Arial">Démonstration sans serveur, avec des données fictives. Rôle : Employé. <a style="color:#fff" href="../index.html">Changer de rôle</a> · <a style="color:#fff" href="../../../travaux.html">Retour au portfolio</a></div>
+
+			<div id="entete">
+				<div id = "enteteG"><img src="../images/LogoGetcet.png" id = "logoGecet" alt = "Mairie de Getcet" title = "Mairie de Getcet" width = "200" heigth = "200"/></div>
+				<div id = "enteteD">
+					Intranet de la Mairie de GETCET S/MER
+
+				</div>
+
+			</div>
+			<div id = "TitreApp">EPI'Solidaire</div>
+	  
+	  
+ 
+    <div id="menuGauche">
+     <div id="infosUtil">
+    
+    
+      </div>  
+        <ul id="menuList">
+			<li >
+			Employé : Compte Demo			<br/>
+               
+            </li>
+			<li>------------------------------------------</li>
+      
+			<li class="smenu">
+              <a href="profilEmploye-profil.html" title="Mon Profil">Mon Profil</a>
+           </li>
+
+      
+           <li class="smenu">
+              <a href="listeCommerces-gererCommerces.html" title="Gestion des commerces">Gestion des commerces</a>
+           </li>
+           <li class="smenu">
+              <a href="listeAcheteurs-gererAcheteurs.html" title="Gestion des acheteurs">Gestion des acheteurs</a>
+           </li>
+			
+		
+				 
+		
+		   <li class="smenu">
+              <a href="../index.html" title="Se déconnecter">Se déconnecter</a>
+           </li>
+		</ul>
+        
+    </div>
+    
+<table class="listeLegere">
+  	   <caption>Liste des commerces enregistrés </caption>
+             <tr>
+			    <th>Id</th>
+                <th>Nom</th>
+				<th>Rue</th>  
+                <th>Code Postal</th>  
+                <th>Ville</th> 
+                <th class="action">Supprimer</th>   				
+             </tr>
+          
+    		
+            <tr>
+			    <td> 1</td>
+                <td> Superette</td>
+                <td>1 rue du littoral</td>
+                <td>83945</td>
+				<td>Getcet sur Mer</td>
+                <td><a href="#" 
+				onclick="return confirm('Voulez-vous vraiment supprimer ce commerce?');">Supprimer ce commerce</a></td>
+            </tr>
+		  
+	</table>
+  	
+<h3>Ajouter un nouvau commerce : </h3>
+
+<form method="POST" action="#" onsubmit="return false">
+	<table  class="listeLegere">
+		<tr>
+			<td>Nom : </td>
+			<td>
+				<input  type='text' name = nom  size='50' maxlength='50'>
+			</td>
+		</tr>
+		<tr>
+			<td>Rue</td>
+			<td>
+				<input  type='text' name = rue  size='50' maxlength='50'>
+			</td>
+		</tr>
+		<tr>
+			<td>Code Postal</td>
+			<td>
+				<input  type='text' name = cp  size='5' maxlength='10'>
+			</td>
+		</tr>
+		<tr>
+			<td>Ville</td>
+			<td>
+		
+				<input type='text' name = ville size='50' maxlength='50'> 
+			</td>
+	</tr>
+
+	</table>
+	<br />
+	
+	<input type='submit' value='Enregister' name='valider'>
+	<input type='reset' value='Annuler' name='annuler'>
+
+	
+</form>
+<p>
+
+  
+<div/>
+	<p>
+	</p>
+	<img src = "../images/img.jpg" id = "pharesGecet" alt = "Phares de Getcet" title = "Phares de Getcet"  height = "200" width = "100%"/>
+	<div id = "piedP">	@Mairie de Getcet S/Mer</div>
+
+  </body>
+</html>
+
+
